@@ -1,0 +1,6 @@
+node_modules
+.env
+build
+dist
+git add .
+git commit -m "MERN Auth Project"
